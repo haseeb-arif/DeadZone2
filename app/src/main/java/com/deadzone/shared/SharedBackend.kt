@@ -19,8 +19,8 @@ import java.util.concurrent.TimeUnit
  * The anon key is meant to be public; the table's row rules (supabase_setup.sql) are what protect the data.
  */
 object SupabaseConfig {
-    const val URL = ""        // for example "https://abcdxyz.supabase.co"
-    const val ANON_KEY = ""
+    const val URL = "https://nvsqhenwplyyfbvvuxmn.supabase.co"        // for example "https://abcdxyz.supabase.co"
+    const val ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im52c3FoZW53cGx5eWZidnZ1eG1uIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY2ODI4MjEsImV4cCI6MjExMjI1ODgyMX0.zod9Il-ZEJ24WeZ8VwHFC7btJtl-YYqHi2rmIQZ_BdI"
 }
 
 data class SharedRow(val id: String, val mbps: Double, val hour: Int)
